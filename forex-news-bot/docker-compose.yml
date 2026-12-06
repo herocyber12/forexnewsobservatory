@@ -4,5 +4,7 @@ services:
     container_name: forex-news-bot
     restart: unless-stopped
     env_file: .env
+    environment:
+      - TZ=Asia/Jakarta
     volumes:
       - ./data:/data
