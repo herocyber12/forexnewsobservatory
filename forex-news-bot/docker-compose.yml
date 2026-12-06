@@ -1,0 +1,8 @@
+services:
+  forex-news-bot:
+    build: .
+    container_name: forex-news-bot
+    restart: unless-stopped
+    env_file: .env
+    volumes:
+      - ./data:/data
